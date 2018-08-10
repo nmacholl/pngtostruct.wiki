@@ -21,3 +21,16 @@ Using the article image from the [Wikipedia entry for PNG files](https://en.wiki
             IEND: []
 
 Note that chunks of the same type are stored as cell arrays preserving the data in each chunk.
+
+## Example 1
+We can examine the contents of the **tEXt** field very easily.
+
+    char(png.tEXt{1})
+
+        ans =
+            'date:create 2018-07-11T00:48:47+00:00'
+
+    char(png.tEXt{2})
+
+        ans =
+            'date:modify 2018-07-11T00:48:47+00:00'
